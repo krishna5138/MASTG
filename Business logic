@@ -1,0 +1,8 @@
+7. Amount Tampering
+1000
+Amount	Test objective
+0	Zero-value validation
+-100	Negative-value validation
+0.001	Decimal precision
+1000000	Transaction limit
+Maximum allowed amount	Boundary testing
